@@ -1,0 +1,21 @@
+{
+    "azure_openai": {
+        "endpoint": "https://your-openai-endpoint.openai.azure.com/",
+        "api_key": "YOUR_AZURE_OPENAI_API_KEY_HERE",
+        "api_version": "2025-01-01",
+        "deployment_name": "gpt-4.1",
+        "max_tokens": 400000,
+        "temperature": 0.3
+    },
+    "kusto": {
+        "cluster_uri": "https://icmcluster.kusto.windows.net",
+        "database": "IcMDataWarehouse",
+        "use_simulation": false
+    },
+    "analysis": {
+        "days_to_analyze": 7,
+        "min_team_incidents": 5,
+        "automation_confidence_threshold": 0.7,
+        "sample_incidents_per_category": 10
+    }
+}

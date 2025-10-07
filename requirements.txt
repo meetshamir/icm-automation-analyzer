@@ -1,0 +1,18 @@
+# IcM Automation Analyzer Requirements
+
+# Core dependencies
+openai>=1.3.0                    # Azure OpenAI integration
+requests>=2.25.0                 # HTTP requests for APIs
+
+# Optional dependencies for enhanced functionality
+azure-identity>=1.12.0           # Azure authentication (optional)
+azure-data-tables>=12.7.0        # Azure Table Storage access
+azure-kusto-data>=3.2.0          # Direct Kusto client (optional)
+azure-kusto-ingest>=3.2.0        # Kusto ingestion (optional)
+
+# Development and testing
+pytest>=7.0.0                    # Testing framework
+pytest-cov>=4.0.0               # Coverage reporting
+
+# Note: The application is designed to work with MCP (Model Context Protocol) servers
+# for Azure integration. If MCP is not available, it will fall back to simulation mode.
